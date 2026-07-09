@@ -1,0 +1,12 @@
+{
+  "storage_path": "/home/data/plugins/MemoryPlugin/storage",
+  "daily_max": 7,
+  "weekly_max": 4,
+  "quarters_max": 4,
+  "archive_years": true,
+  "hot_threshold": 5,
+  "hot_weeks_to_act": 2,
+  "self_reflection_interval_hours": 24,
+  "web_search_enabled": false,
+  "log_level": "DEBUG"
+}

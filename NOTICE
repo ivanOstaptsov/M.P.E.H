@@ -1,0 +1,23 @@
+M.P.E.H. — Memory Plugin/Engine-Hybrid
+
+This software includes the following third-party components:
+
+1. ONNX Runtime (https://onnxruntime.ai/)
+   License: MIT License
+   Copyright (c) Microsoft Corporation
+
+2. all-MiniLM-L6-v2 (https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+   License: Apache License 2.0
+   Copyright (c) Sentence Transformers
+
+3. SQLite JDBC (https://github.com/xerial/sqlite-jdbc)
+   License: Apache License 2.0
+   Copyright (c) Taro L. Saito
+
+4. kotlinx-coroutines (https://github.com/Kotlin/kotlinx.coroutines)
+   License: Apache License 2.0
+   Copyright (c) JetBrains s.r.o.
+
+5. Gson (https://github.com/google/gson)
+   License: Apache License 2.0
+   Copyright (c) Google LLC
