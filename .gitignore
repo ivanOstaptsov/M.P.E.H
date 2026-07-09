@@ -1,0 +1,4 @@
+build/libs/*.jar
+build/distributions/*
+*.tar
+*.zip
